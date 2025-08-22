@@ -1,4 +1,5 @@
 **Recruit someone to your colony who has the trait '[TRAIT]'.**
+* Objective Type: **Single-use**
 
 ## Requirements
 - Recruit a **permanent** colonist with the listed trait.
